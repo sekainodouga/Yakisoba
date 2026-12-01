@@ -1,0 +1,73 @@
+```css
+/* 全体 */
+body {
+    margin: 0;
+    font-family: "Meiryo", sans-serif;
+    background-color: #f5f8f2;
+    color: #333;
+}
+
+/* ヘッダー */
+header {
+    background-color: #5b9b75;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* メイン */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* スポット紹介 */
+.spot {
+    background-color: white;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.spot h3 {
+    color: #43845d;
+    font-size: 22px;
+}
+
+.spot img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.spot p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* フッター */
+footer {
+    background-color: #3e684f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+```
