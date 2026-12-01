@@ -63,6 +63,10 @@ section h2 {
     font-size: 16px;
 }
 
+#spot3{
+    color: red;
+}
+
 /* フッター */
 footer {
     background-color: #3e684f;
